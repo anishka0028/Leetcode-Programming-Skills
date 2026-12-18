@@ -10,9 +10,7 @@ void moveZeroes(int* nums, int numsSize) {
             i--;
         }
     }
-    printf("[");
     for(int i=0;i<n;i++){
         printf("%d ",nums[i]);
     }
-    printf("]");
 }
