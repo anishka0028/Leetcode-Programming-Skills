@@ -41,4 +41,9 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0283-move-zeroes](https://github.com/anishka0028/Leetcode-Programming-Skills/tree/main/0283-move-zeroes/) | Easy |
+| [1822-sign-of-the-product-of-an-array](https://github.com/anishka0028/Leetcode-Programming-Skills/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1822-sign-of-the-product-of-an-array](https://github.com/anishka0028/Leetcode-Programming-Skills/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 <!---LeetCode Topics End-->
