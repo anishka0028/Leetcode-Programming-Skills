@@ -42,6 +42,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0283-move-zeroes](https://github.com/anishka0028/Leetcode-Programming-Skills/tree/main/0283-move-zeroes/) | Easy |
+| [0896-monotonic-array](https://github.com/anishka0028/Leetcode-Programming-Skills/tree/main/0896-monotonic-array/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/anishka0028/Leetcode-Programming-Skills/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/anishka0028/Leetcode-Programming-Skills/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 ## Math
